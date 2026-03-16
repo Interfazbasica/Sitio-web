@@ -1,0 +1,258 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f5f6fa;
+    }
+    
+    .navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+    background:white;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+    }
+    
+    .menu a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#333;
+    }
+    
+    .hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    }
+    
+    .btn{
+    margin-top:20px;
+    padding:12px 25px;
+    background:white;
+    color:#2a5298;
+    border:none;
+    border-radius:25px;
+    }
+    
+    .section{
+    padding:80px 10%;
+    text-align:center;
+    }
+    
+    .section1{background:#f0f6ff}
+    .section2{background:#fff4ef}
+    .section3{background:#f0fff4}
+    .section4{background:#f8f0ff}
+    .section5{background:#f7f7f7}
+    .section6{background:#eef2ff}
+    
+    /* cards */
+    
+    .cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+    flex-wrap:wrap;
+    }
+    
+    .card{
+    background:white;
+    padding:25px;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    /* charts */
+    
+    .charts{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:40px;
+    margin-top:40px;
+    }
+    
+    .chartBox{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    /* timeline */
+    
+    .timeline{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:40px;
+    flex-wrap:wrap;
+    }
+    
+    .step{
+    background:#2a5298;
+    color:white;
+    padding:15px 25px;
+    border-radius:20px;
+    }
+    
+    /* arbol */
+    
+    .tree{
+    margin-top:40px;
+    }
+    
+    .node{
+    display:inline-block;
+    background:#4CAF50;
+    color:white;
+    padding:12px 20px;
+    margin:10px;
+    border-radius:8px;
+    font-weight:bold;
+    }
+    
+    .root{
+    background:#2a5298;
+    }
+    
+    .level{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    }
+    
+    .arrow{
+    font-size:25px;
+    }
+    
+    /* formulario */
+    
+    form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    }
+    
+    input,textarea{
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    }
+    
+    button{
+    background:#2a5298;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:6px;
+    cursor:pointer;
+    }
+    
+    .error{
+    border:2px solid red;
+    }
+    
+    #formMsg{
+    font-weight:bold;
+    }
+
+    .descripcionProceso{
+
+margin-top:30px;
+padding:20px;
+
+background:white;
+
+border-radius:10px;
+
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+
+max-width:600px;
+margin-left:auto;
+margin-right:auto;
+
+font-size:16px;
+
+transition:all 0.3s ease;
+
+}
+
+.step{
+
+background:#2a5298;
+color:white;
+
+border:none;
+
+padding:14px 24px;
+
+border-radius:25px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+.step:hover{
+
+background:#1e3c72;
+transform:scale(1.05);
+
+}
+
+.descripcionProceso{
+
+    margin-top:30px;
+    padding:20px;
+    
+    background:white;
+    
+    border-radius:10px;
+    
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    
+    max-width:600px;
+    margin-left:auto;
+    margin-right:auto;
+    
+    font-size:16px;
+    
+    transition:all 0.3s ease;
+    
+    }
+    
+    .step{
+    
+    background:#2a5298;
+    color:white;
+    
+    border:none;
+    
+    padding:14px 24px;
+    
+    border-radius:25px;
+    
+    cursor:pointer;
+    
+    transition:0.3s;
+    
+    }
+    
+    .step:hover{
+    
+    background:#1e3c72;
+    transform:scale(1.05);
+    
+    }

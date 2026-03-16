@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Usabilidad y UX</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">Arquitectura UX</div>
+
+<div class="menu">
+
+<a href="#inicio">Inicio</a>
+<a href="#usabilidad">Usabilidad</a>
+<a href="#ingenieria">Ingeniería</a>
+<a href="#dashboard">Dashboard</a>
+<a href="#proceso">Proceso UX</a>
+<a href="#modelos">Modelos</a>
+<a href="#contacto">Contacto</a>
+
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section id="inicio" class="hero">
+
+<h1>Usabilidad y Diseño Centrado en el Usuario</h1>
+
+<p>
+La usabilidad permite diseñar sistemas eficientes,
+fáciles de utilizar y centrados en el usuario,
+mejorando la interacción humano-computador.
+</p>
+
+<button class="btn">Explorar</button>
+
+</section>
+
+
+<!-- USABILIDAD -->
+
+<section id="usabilidad" class="section section1">
+
+<h2>Usabilidad</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Facilidad de aprendizaje</h3>
+
+<p>
+El sistema debe permitir que los usuarios aprendan
+rápidamente a utilizar sus funciones.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Eficiencia</h3>
+
+<p>
+Los usuarios deben completar tareas con rapidez
+una vez que conocen el sistema.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Satisfacción</h3>
+
+<p>
+La interacción debe generar una experiencia
+positiva para el usuario.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- INGENIERIA -->
+
+<section id="ingenieria" class="section section2">
+
+<h2>Ingeniería de Usabilidad</h2>
+
+<p class="text">
+
+La ingeniería de usabilidad aplica metodologías y técnicas para
+analizar, diseñar y evaluar sistemas interactivos centrados en el
+usuario. Su objetivo es mejorar la eficiencia, efectividad y
+satisfacción en la interacción humano-computador.
+
+</p>
+
+</section>
+
+
+
+<!-- DASHBOARD -->
+
+<section id="dashboard" class="section section3">
+
+<h2>Dashboard UX</h2>
+
+<div class="charts">
+
+<div class="chartBox">
+<canvas id="chart1"></canvas>
+</div>
+
+<div class="chartBox">
+<canvas id="chart2"></canvas>
+</div>
+
+<div class="chartBox">
+<canvas id="chart3"></canvas>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- PROCESO UX -->
+
+<section id="proceso" class="section section4">
+
+    <h2>Proceso UX</h2>
+    
+    <div class="timeline">
+    
+    <button class="step" onclick="mostrarProceso('investigacion')">
+    Investigación
+    </button>
+    
+    <button class="step" onclick="mostrarProceso('personas')">
+    Personas
+    </button>
+    
+    <button class="step" onclick="mostrarProceso('wireframes')">
+    Wireframes
+    </button>
+    
+    <button class="step" onclick="mostrarProceso('prototipo')">
+    Prototipo
+    </button>
+    
+    <button class="step" onclick="mostrarProceso('testing')">
+    Testing
+    </button>
+    
+    </div>
+    
+    <div class="descripcionProceso" id="descripcionProceso">
+    
+    Haz clic en una etapa para ver su descripción.
+    
+    </div>
+    
+</section>
+
+
+
+<!-- ARBOL -->
+
+<section id="modelos" class="section section5">
+
+<h2>Árbol Genealógico de Modelos de Usabilidad</h2>
+
+<div class="tree">
+
+<div class="node root">ISO 9241</div>
+
+<div class="arrow">↓</div>
+
+<div class="level">
+
+<div class="node">Jakob Nielsen</div>
+<div class="node">Shackel</div>
+<div class="node">Donald Norman</div>
+
+</div>
+
+<div class="arrow">↓</div>
+
+<div class="level">
+
+<div class="node">Heurísticas</div>
+<div class="node">Usabilidad Cognitiva</div>
+<div class="node">Emotional Design</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- CONTACTO -->
+
+<section id="contacto" class="section section6">
+
+<h2>Contacto</h2>
+
+<form id="formulario">
+
+<input type="text" id="nombre" placeholder="Nombre">
+
+<input type="email" id="correo" placeholder="Correo">
+
+<textarea id="mensaje" placeholder="Mensaje"></textarea>
+
+<button type="submit">Enviar</button>
+
+<p id="formMsg"></p>
+
+</form>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
